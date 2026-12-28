@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" role="img" aria-label="Illustrated avatar of Jawaria Azhar">
+  <defs>
+    <linearGradient id="hj" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b2f63"/>
+      <stop offset="1" stop-color="#241c42"/>
+    </linearGradient>
+    <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d2357"/>
+      <stop offset="1" stop-color="#121640"/>
+    </linearGradient>
+    <linearGradient id="lid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4f5fb"/>
+      <stop offset="1" stop-color="#d9dcec"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffd36b" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#ffd36b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- AI network, top right -->
+  <g stroke="#ffffff" stroke-opacity=".55" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <path d="M318 96 L356 128 L328 168 L318 96 M356 128 L378 74 M318 96 L378 74"/>
+  </g>
+  <circle cx="356" cy="128" r="22" fill="url(#glow)"/>
+  <g fill="#ffffff">
+    <circle cx="318" cy="96" r="7"/>
+    <circle cx="378" cy="74" r="6"/>
+    <circle cx="328" cy="168" r="6"/>
+  </g>
+  <circle cx="356" cy="128" r="9" fill="#ff7a59" stroke="#ffffff" stroke-width="3"/>
+
+  <!-- sparkles -->
+  <path d="M78 120 l6 16 16 6 -16 6 -6 16 -6 -16 -16 -6 16 -6z" fill="#ffd36b"/>
+  <path d="M350 236 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z" fill="#ffffff" fill-opacity=".85"/>
+  <path d="M60 230 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" fill="#ffffff" fill-opacity=".7"/>
+
+  <!-- body -->
+  <path d="M52 440 C56 352 118 300 200 300 C282 300 344 352 348 440 Z" fill="url(#bd)"/>
+
+  <!-- hijab, back -->
+  <path d="M200 66 C136 66 112 120 114 178 C116 236 126 276 104 318 L296 318 C274 276 284 236 286 178 C288 120 264 66 200 66 Z" fill="url(#hj)"/>
+
+  <!-- face -->
+  <ellipse cx="200" cy="172" rx="50" ry="60" fill="#f2c9aa"/>
+  <g fill="none" stroke="#5a3b46" stroke-width="4" stroke-linecap="round">
+    <path d="M176 168 q8 -7 16 0"/>
+    <path d="M208 168 q8 -7 16 0"/>
+    <path d="M188 196 q12 10 24 0"/>
+  </g>
+  <ellipse cx="172" cy="188" rx="9" ry="5" fill="#f08c8c" opacity=".35"/>
+  <ellipse cx="228" cy="188" rx="9" ry="5" fill="#f08c8c" opacity=".35"/>
+  <!-- hijab frame around the face -->
+  <ellipse cx="200" cy="170" rx="56" ry="67" fill="none" stroke="url(#hj)" stroke-width="12"/>
+  <path d="M146 140 C160 104 240 104 254 140" fill="none" stroke="#4a3d78" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+
+  <!-- hijab drape over the chest -->
+  <path d="M116 286 C140 338 260 338 284 286 L306 332 C262 386 138 386 94 332 Z" fill="url(#hj)"/>
+  <path d="M150 322 C180 340 220 340 250 322" fill="none" stroke="#4a3d78" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+
+  <!-- laptop (back of the lid) -->
+  <rect x="118" y="330" width="164" height="104" rx="12" fill="url(#lid)"/>
+  <rect x="118" y="424" width="164" height="12" rx="4" fill="#b9bdd6"/>
+  <circle cx="200" cy="380" r="17" fill="#2747d6"/>
+  <path d="M200 368 l3.5 9 9 3.5 -9 3.5 -3.5 9 -3.5 -9 -9 -3.5 9 -3.5z" fill="#ffffff"/>
+
+  <!-- hands -->
+  <ellipse cx="116" cy="384" rx="15" ry="13" fill="#f2c9aa"/>
+  <ellipse cx="284" cy="384" rx="15" ry="13" fill="#f2c9aa"/>
+</svg>

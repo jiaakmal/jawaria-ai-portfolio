@@ -13,7 +13,7 @@ Save these files with these exact names. Each one appears on the site automatica
 
 | File | Where it shows |
 |---|---|
-| `assets/img/jawaria.png` | Your photo in the home section (square or portrait works best) |
+| `assets/img/avatar.svg` | Illustrated avatar in the home section |
 | `assets/img/projects/ielts-1.png` | Main IELTS Speaking Lab screenshot (inside the browser frame) |
 | `assets/img/projects/ielts-2.png` … `ielts-4.png` | Extra IELTS screenshots shown as thumbnails (optional) |
 | `assets/img/projects/fitness-1.png` … `fitness-3.png` | Fitness app phone screens |
