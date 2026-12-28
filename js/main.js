@@ -74,6 +74,22 @@
     });
   });
 
+  /* ---------- demo video player ---------- */
+  var vd = document.getElementById("vd"), vdVideo = document.getElementById("vdVideo");
+  function closeVideo() { vdVideo.pause(); vdVideo.removeAttribute("src"); vdVideo.load(); if (vd.open) vd.close(); }
+  document.querySelectorAll(".demo-btn").forEach(function (b) {
+    b.addEventListener("click", function () {
+      document.getElementById("vdTitle").textContent = b.dataset.title;
+      vdVideo.poster = b.dataset.poster || "";
+      vdVideo.src = b.dataset.video;
+      if (typeof vd.showModal === "function") vd.showModal(); else vd.setAttribute("open", "");
+      var pr = vdVideo.play(); if (pr && pr.catch) pr.catch(function () {});
+    });
+  });
+  document.getElementById("vdClose").addEventListener("click", closeVideo);
+  vd.addEventListener("click", function (e) { if (e.target === vd) closeVideo(); });
+  vd.addEventListener("cancel", function (e) { e.preventDefault(); closeVideo(); });
+
   /* ---------- lightbox ---------- */
   function openLightbox(src, alt) {
     var lb = document.createElement("div");

@@ -309,7 +309,7 @@
           <li>Billing with Lemon Squeezy, email with Resend</li>
         </ul>
         <div class="tags" style="margin-bottom:20px"><span>Next.js</span><span>TypeScript</span><span>Neon Postgres</span><span>Prisma</span><span>DeepSeek</span><span>Tiptap</span></div>
-        <div><a class="btn btn-p" href="https://www.ieltsspeakinglab.com/" target="_blank" rel="noopener">Visit live site ↗</a></div>
+        <div class="feat-cta"><a class="btn btn-p" href="https://www.ieltsspeakinglab.com/" target="_blank" rel="noopener">Visit live site ↗</a><button type="button" class="demo-btn" data-video="assets/video/ielts.mp4" data-poster="assets/video/ielts-poster.jpg" data-title="IELTS Speaking Lab · product tour"><span class="play" aria-hidden="true"></span>Watch demo</button></div>
       </div>
     </div>
 
@@ -355,6 +355,7 @@
           <li>Push notifications with Firebase and real-time chat with Stream Chat</li>
         </ul>
         <div class="tags"><span>OpenAI</span><span>Whisper</span><span>NestJS</span><span>MongoDB</span><span>React Native</span><span>TypeScript</span><span>Redis</span></div>
+        <div class="feat-cta"><button type="button" class="demo-btn" data-video="assets/video/mobile.mp4" data-poster="assets/video/mobile-poster.jpg" data-title="Room 8 · mobile app walkthrough"><span class="play" aria-hidden="true"></span>App walkthrough</button><button type="button" class="demo-btn" data-video="assets/video/room8.mp4" data-poster="assets/video/room8-poster.jpg" data-title="Room 8 · admin dashboard tour"><span class="play" aria-hidden="true"></span>Admin dashboard demo</button></div>
       </div>
     </div>
 
@@ -388,6 +389,7 @@
           <li>Menu, recipes and sub-recipes linked to inventory and a central store</li>
         </ul>
         <div class="tags"><span>AI assistant</span><span>Forecasting</span><span>Angular</span><span>TypeScript</span><span>.NET 8</span><span>EF Core</span><span>SQL Server</span><span>i18n / RTL</span></div>
+        <div class="feat-cta"><button type="button" class="demo-btn" data-video="assets/video/sufrivo.mp4" data-poster="assets/video/sufrivo-poster.jpg" data-title="Sufrivo · English and Arabic tour"><span class="play" aria-hidden="true"></span>Watch demo</button></div>
       </div>
     </div>
 
@@ -538,6 +540,14 @@
   </div>
 </section>
 </main>
+
+<dialog class="vd" id="vd" aria-labelledby="vdTitle">
+  <div class="vd-box">
+    <div class="vd-head"><b id="vdTitle">Demo</b><button type="button" class="vd-x" id="vdClose" aria-label="Close video">✕</button></div>
+    <video id="vdVideo" controls playsinline muted preload="metadata"></video>
+    <p class="vd-note">Silent screen recording of the real product.</p>
+  </div>
+</dialog>
 
 <!-- FOOTER -->
 <footer>
